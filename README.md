@@ -8,7 +8,7 @@ The documents in `corpus/` are synthetic ("FICTIONAL TEST DATA").
 
 ## Setup
 
-You do these steps at the start of the workshop.
+You do these steps at the start of (or before) the workshop.
 
 ### 1. Install Docker (and Ubuntu on Windows)
 
