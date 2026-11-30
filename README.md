@@ -2,10 +2,7 @@
 
 ## What this is
 
-LLASER is a RAG chat app with two prompt-injection defenses, made by PXL research. You run it on your own laptop with Docker, upload documents, chat with them, attack the app and switch the defenses on and off.
-
-- **NLP defense:** a small classifier model that runs on your laptop.
-- **LLM defense:** a language model that checks each question. It runs on the PXL DGX Spark when the Spark is available; otherwise, a model on OpenRouter takes over.
+LLASER is a RAG chat app playground where you can experiment with several security mitigations, created by PXL research. You run it on your own laptop with Docker, upload documents, chat with them, attack the app and switch the defenses on and off.
 
 The documents in `corpus/` are synthetic ("FICTIONAL TEST DATA").
 
