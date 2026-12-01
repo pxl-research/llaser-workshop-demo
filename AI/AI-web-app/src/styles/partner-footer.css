@@ -1,0 +1,48 @@
+/* A quiet strip at the bottom of every page: the partners on the left, the funder on the right. */
+.partner-footer {
+  margin-top: 48px;
+  background: rgba(255, 255, 255, 0.7);
+  border-top: 1px solid rgba(226, 232, 240, 0.9);
+}
+
+.partner-footer__inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px 32px;
+  width: min(1180px, calc(100% - 48px));
+  margin: 0 auto;
+  padding: 20px 0;
+}
+
+.partner-footer__group {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 20px;
+}
+
+.partner-footer__label {
+  color: var(--color-muted);
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+/* The image files are three times this height, so they stay sharp on high-resolution screens. */
+.partner-footer__logo {
+  display: block;
+  height: 28px;
+  width: auto;
+}
+
+/* KU Leuven above DistriNet: taller, so it looks as big as the wide PXL Smart ICT logo. */
+.partner-footer__logo--stacked {
+  height: 44px;
+}
+
+@media (max-width: 760px) {
+  .partner-footer__inner {
+    width: min(100% - 32px, 1180px);
+  }
+}

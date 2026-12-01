@@ -44,8 +44,20 @@ describe("App shell", () => {
     render(<App />);
 
     expect(screen.getByRole("heading", { name: "LLASER" })).toBeInTheDocument();
-    expect(within(screen.getByRole("banner")).queryAllByRole("img")).toHaveLength(0);
+    // The heading is the LLASER logo, the only image in the header.
+    const headerImages = within(screen.getByRole("banner")).getAllByRole("img");
+    expect(headerImages.map((image) => image.getAttribute("alt"))).toEqual(["LLASER"]);
     expect(screen.getByText("Chat page content")).toBeInTheDocument();
+  });
+
+  it("shows the project partners and the funder in the footer", () => {
+    render(<App />);
+
+    const footer = screen.getByRole("contentinfo");
+    const logos = within(footer).getAllByRole("img").map((image) => image.getAttribute("alt"));
+    expect(logos).toEqual(["PXL Smart ICT", "KU Leuven DistriNet", "VLAIO"]);
+    expect(within(footer).getByText("A research project by")).toBeInTheDocument();
+    expect(within(footer).getByText("Supported by")).toBeInTheDocument();
   });
 
   it("switches between Chat, Controls, Alerts and Automated red teaming pages", () => {

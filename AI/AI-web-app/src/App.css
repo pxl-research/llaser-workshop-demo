@@ -36,6 +36,13 @@
   line-height: 1;
 }
 
+/* The LLASER logo file is three times this height, so it stays sharp on high-resolution screens. */
+.header-logo {
+  display: block;
+  height: 40px;
+  width: auto;
+}
+
 .header-subtitle {
   margin: 6px 0 0;
   color: var(--color-muted);

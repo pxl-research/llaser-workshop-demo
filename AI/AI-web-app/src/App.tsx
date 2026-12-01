@@ -3,6 +3,8 @@ import type { ReactNode, ErrorInfo } from 'react'
 
 import { SystemReadinessProvider } from './components/SystemReadinessContext'
 import { SystemReadinessBanner } from './components/SystemReadinessBanner'
+import { PartnerFooter } from './components/PartnerFooter'
+import llaserLogo from './assets/logos/llaser.png'
 
 import ChatPage from './pages/ChatPage.tsx'
 import SecurityPage from './pages/SecurityPage.tsx'
@@ -59,7 +61,9 @@ function App() {
         <div className="header-inner">
           <div className="header-content">
             <div>
-              <h1 className="header-text">LLASER</h1>
+              <h1 className="header-text">
+                <img src={llaserLogo} alt="LLASER" className="header-logo" />
+              </h1>
               <p className="header-subtitle">RAG chat with prompt-injection defenses</p>
             </div>
           </div>
@@ -125,6 +129,8 @@ function App() {
           </ErrorBoundary>
         )}
       </main>
+
+      <PartnerFooter />
     </SystemReadinessProvider>
   )
 }
