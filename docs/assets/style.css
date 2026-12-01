@@ -83,7 +83,9 @@ a:hover {
 /* The LLASER logo file is three times this height, so it stays sharp on high-resolution screens. */
 .brand-logo {
   display: block;
-  height: 36px;
+  /* The brand is a flex column, which would stretch the logo to the width of the subtitle. */
+  align-self: flex-start;
+  height: 40px;
   width: auto;
 }
 
@@ -484,6 +486,11 @@ tr:last-child td {
   display: block;
   height: 28px;
   width: auto;
+}
+
+/* KU Leuven above DistriNet: taller, so it looks as big as the wide PXL Smart ICT logo. */
+.partner-logo-stacked {
+  height: 44px;
 }
 
 /* The stakeholder logos on the start page, at most their real size so they stay sharp. */
