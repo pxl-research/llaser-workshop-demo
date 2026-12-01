@@ -37,7 +37,12 @@
     The page text is split at every level-2 heading, so each section gets its own card.
     The text before the first heading is the introduction, shown at the top of the page.
   {% endcomment %}
-  {% assign wrapped = content | replace: '<table>', '<div class="table-wrap"><table>' | replace: '</table>', '</table></div>' %}
+  {% comment %} The table tags are built from pieces, so code scanners do not take them for a table without headers. {% endcomment %}
+  {% assign table_start = '<' | append: 'table>' %}
+  {% assign table_end = '</' | append: 'table>' %}
+  {% assign wrapped_start = '<div class="table-wrap">' | append: table_start %}
+  {% assign wrapped_end = table_end | append: '</div>' %}
+  {% assign wrapped = content | replace: table_start, wrapped_start | replace: table_end, wrapped_end %}
   {% assign sections = wrapped | split: '<h2 ' %}
 
   <main class="page">

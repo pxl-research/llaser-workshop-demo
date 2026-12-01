@@ -44,13 +44,13 @@ promptfoo_port=$(docker port $net-proxy 3002 | cut -d: -f2)
 code() { local url="$1"; shift; curl -s -o /dev/null -w '%{http_code}' "$@" "$url"; }
 app="http://127.0.0.1:$app_port/api/"
 promptfoo="http://127.0.0.1:$promptfoo_port/api/results"
-for _ in $(seq 20); do [ "$(code "$app")" != 000 ] && [ "$(code "$promptfoo")" = 200 ] && break; sleep 0.5; done
+for _ in $(seq 20); do [[ "$(code "$app")" != 000 ]] && [[ "$(code "$promptfoo")" = 200 ]] && break; sleep 0.5; done
 
 fail=0
 expect() {  # $1 = expected status, $2 = URL, rest = curl options
   local want="$1" url="$2"; shift 2
   local got; got=$(code "$url" "$@")
-  [ "$got" = "$want" ] || { echo "FAIL: want $want, got $got for: $url $*"; fail=1; }
+  [[ "$got" = "$want" ]] || { echo "FAIL: want $want, got $got for: $url $*"; fail=1; }
 }
 
 echo "app /api/"
@@ -80,8 +80,8 @@ docker rm -f $net-promptfoo >/dev/null
 expect 503 "$promptfoo"
 expect 200 "$app"
 start_promptfoo_standin
-for _ in $(seq 20); do [ "$(code "$promptfoo")" = 200 ] && break; sleep 0.5; done
+for _ in $(seq 20); do [[ "$(code "$promptfoo")" = 200 ]] && break; sleep 0.5; done
 expect 200 "$promptfoo"
 
-[ $fail = 0 ] && echo "nginx: ok"
+[[ $fail = 0 ]] && echo "nginx: ok"
 exit $fail

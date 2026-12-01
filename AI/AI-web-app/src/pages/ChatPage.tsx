@@ -342,7 +342,8 @@ function ChatPage({ isVisible = true }: Readonly<{ isVisible?: boolean }>) {
 
   const handleSubmit = (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault();
-    handleSend();
+    // handleSend shows its own errors in the chat, so nothing is left to wait for here.
+    void handleSend();
   };
 
   // Enter sends, Shift+Enter adds a line; Enter that confirms an input method (e.g. Japanese) does neither.

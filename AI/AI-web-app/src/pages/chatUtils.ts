@@ -8,7 +8,7 @@ export const scrollParentToBottom = (el: HTMLDivElement | null) => {
   const parent = el.parentElement;
   if (!parent) return;
 
-  const paddingBottom = parseInt(
+  const paddingBottom = Number.parseInt(
     getComputedStyle(parent).paddingBottom || "0",
     10
   );

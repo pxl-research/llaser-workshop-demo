@@ -1,7 +1,7 @@
 import logging
 import threading
 import uuid
-from datetime import datetime
+from datetime import datetime, timezone
 from typing import Dict, List, Optional
 
 
@@ -32,7 +32,8 @@ def create_malicious_prompt_alert(
     alert = {
         "id": alert_id,
         "prompt": prompt,
-        "timestamp": datetime.utcnow().isoformat(),
+        # With "+00:00", so the browser shows the alert time in the local time zone.
+        "timestamp": datetime.now(timezone.utc).isoformat(),
         "riskLevel": risk_level,
         "threatTypes": threat_types,
         "sessionID": session_id,

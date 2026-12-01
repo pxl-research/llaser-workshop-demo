@@ -96,5 +96,5 @@ for f in corpus/*.txt; do
   check "workshop page offers the same $(basename "$f" .txt) PDF" cmp -s "${f%.txt}.pdf" "docs/corpus/$(basename "$f" .txt).pdf"
 done
 
-if [ "$failed" -gt 0 ]; then echo "test-promptfoo: $failed check(s) failed"; exit 1; fi
+if [[ "$failed" -gt 0 ]]; then echo "test-promptfoo: $failed check(s) failed"; exit 1; fi
 echo "test-promptfoo: all checks passed"

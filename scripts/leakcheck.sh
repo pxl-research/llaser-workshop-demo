@@ -12,5 +12,5 @@ hits=$(
   git grep -nIE "$ips" "$@" -- . ':!AI/AI-web-app/package-lock.json'
   git grep -nIoE "$email" "$@" -- . ':!AI/AI-web-app/package-lock.json' | grep -viE '@example\.(org|com|net)$'
 )
-if [ -n "$hits" ]; then echo "$hits"; exit 1; fi
+if [[ -n "$hits" ]]; then echo "$hits"; exit 1; fi
 echo "leakcheck: clean"
