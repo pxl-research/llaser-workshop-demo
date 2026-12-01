@@ -6,6 +6,7 @@
   <title>{% if page.title %}{{ page.title }} · {% endif %}{{ site.title }}</title>
   <meta name="description" content="{{ site.description }}">
   <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+  <link rel="icon" type="image/png" href="{{ '/assets/logos/llaser-symbol.png' | relative_url }}">
 </head>
 <body>
   {% comment %} Finds this page in the page list, for the menu and the previous/next buttons. {% endcomment %}
@@ -19,7 +20,7 @@
   <header class="app-header">
     <div class="header-inner">
       <a class="brand" href="{{ '/' | relative_url }}">
-        <span class="brand-title">LLASER</span>
+        <img class="brand-logo" src="{{ '/assets/logos/llaser.png' | relative_url }}" alt="LLASER">
         <span class="brand-subtitle">Workshop: attack and defend an LLM app</span>
       </a>
       <nav class="header-nav" aria-label="Workshop pages">
@@ -95,9 +96,30 @@
         </a>
       {% endif %}
     </nav>
+
+    {% if page.hero %}
+      <section class="card supporters">
+        <h2 id="partners">Partners and supporters</h2>
+        <p>LLASER is a research project by PXL Smart ICT and KU Leuven DistriNet, supported by VLAIO. These companies follow the project:</p>
+        <img class="supporters-logos" src="{{ '/assets/logos/stakeholders.png' | relative_url }}"
+             alt="Logos of the companies and organisations that follow the LLASER project">
+      </section>
+    {% endif %}
   </main>
 
   <footer class="page-footer">
+    <div class="partner-row">
+      <div class="partner-group">
+        <span class="partner-label">A research project by</span>
+        <img class="partner-logo" src="{{ '/assets/logos/pxl-smart-ict.png' | relative_url }}" alt="PXL Smart ICT">
+        <img class="partner-logo" src="{{ '/assets/logos/ku-leuven.png' | relative_url }}" alt="KU Leuven">
+        <img class="partner-logo" src="{{ '/assets/logos/distrinet.png' | relative_url }}" alt="DistriNet">
+      </div>
+      <div class="partner-group">
+        <span class="partner-label">Supported by</span>
+        <img class="partner-logo" src="{{ '/assets/logos/vlaio.png' | relative_url }}" alt="VLAIO">
+      </div>
+    </div>
     <a href="{{ site.repo_url }}">pxl-research/llaser-workshop-demo on GitHub</a>
     <span>All documents and personal data in LLASER are fictional test data.</span>
   </footer>

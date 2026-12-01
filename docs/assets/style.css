@@ -80,11 +80,11 @@ a:hover {
   text-decoration: none;
 }
 
-.brand-title {
-  font-size: 1.6rem;
-  font-weight: 800;
-  letter-spacing: -0.04em;
-  line-height: 1;
+/* The LLASER logo file is three times this height, so it stays sharp on high-resolution screens. */
+.brand-logo {
+  display: block;
+  height: 36px;
+  width: auto;
 }
 
 .brand-subtitle {
@@ -452,4 +452,45 @@ tr:last-child td {
     flex: 1;
     min-width: 0;
   }
+}
+
+/* ===== PARTNERS ===== */
+
+/* The partners and the funder: a full-width row above the footer links. */
+.partner-row {
+  display: flex;
+  flex-basis: 100%;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px 32px;
+  padding-bottom: 20px;
+  margin-bottom: 8px;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.partner-group {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 20px;
+}
+
+.partner-label {
+  font-weight: 600;
+}
+
+.partner-logo {
+  display: block;
+  height: 28px;
+  width: auto;
+}
+
+/* The stakeholder logos on the start page, at most their real size so they stay sharp. */
+.supporters-logos {
+  display: block;
+  width: 100%;
+  max-width: 509px;
+  height: auto;
+  margin: 8px auto 0;
 }

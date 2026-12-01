@@ -1,7 +1,7 @@
 # GitHub Pages settings for the workshop site. Every page uses _layouts/default.html,
 # which matches the LLASER app style.
 title: LLASER workshop
-description: Attack and defend an LLM app with RAG, in a 3-hour hands-on workshop.
+description: Attack and defend an LLM app with RAG, in a Hands-on workshop.
 
 repo_url: https://github.com/pxl-research/llaser-workshop-demo
 # Leave empty until the cloud environment is online; the start page then shows "The link follows soon".
