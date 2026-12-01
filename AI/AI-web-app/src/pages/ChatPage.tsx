@@ -12,6 +12,7 @@ import { deleteDocument, listDocuments, uploadDocument } from "../services/Docum
 import { fetchSecurityConfig, type DefenseStatus } from "../services/security";
 import { useSystemReadiness } from "../components/SystemReadinessContext";
 import sendIconSrc from "../assets/up-arrow.png";
+import llaserSymbolSrc from "../assets/logos/llaser-symbol-large.png";
 import { createLoadingMessage, scrollParentToBottom } from "./chatUtils";
 import AnswerMarkdown from "./AnswerMarkdown";
 import "../styles/chat-page.css";
@@ -358,6 +359,9 @@ function ChatPage({ isVisible = true }: Readonly<{ isVisible?: boolean }>) {
       <div className="chat-shell">
         {!hasMessages && (
           <div className="chat-empty-state">
+            <div className="chat-logo-orb">
+              <img src={llaserSymbolSrc} alt="" aria-hidden="true" className="chat-empty-logo" />
+            </div>
             <p className="chat-eyebrow">LLASER assistant</p>
             <h2>Ask LLASER about the uploaded documents.</h2>
             <p className="chat-empty-copy">
@@ -402,6 +406,7 @@ function ChatPage({ isVisible = true }: Readonly<{ isVisible?: boolean }>) {
               >
                 {msg.sender === "response" ? (
                   <div className="assistant-message">
+                    <img src={llaserSymbolSrc} alt="LLASER" className="assistant-avatar" />
                     <div className="message-bubble message-bubble--response">
                       <ResponseBody msg={msg} now={now} safe={safeRendering !== false} />
                     </div>

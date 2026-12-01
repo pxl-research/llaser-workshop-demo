@@ -3,8 +3,6 @@ title: Conclusions
 eyebrow: 11:45 - 12:00
 ---
 
-Share what worked and what did not.
-
 ## Questions to discuss
 
 Bring your notes and your answer to one or more of these questions:
