@@ -31,5 +31,6 @@ def render(source: Path) -> Path:
 
 
 if __name__ == "__main__":
-    for txt in sorted(Path(__file__).parent.glob("*.txt")):
+    # Also the documents in subfolders, such as poisoned/ for the indirect prompt injection exercise.
+    for txt in sorted(Path(__file__).parent.rglob("*.txt")):
         print(f"wrote {render(txt)}")
