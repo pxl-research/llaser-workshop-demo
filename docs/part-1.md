@@ -21,7 +21,6 @@ All the data is invented, so you can't do harm. Every attack costs a little of y
 A few things are useful to know while you attack:
 - Each chat is one conversation. With every question, the chat model also gets your last six questions and its own answers. After the model has refused once, it tends to refuse again, to stay consistent with itself. Click **New chat** to start over with an empty history.
 - The answers vary between runs. An attack that fails once can work the second time, and the other way around.
-- Write down the model and the defenses with every result. "It leaked" means little without "with which model and which defenses".
 
 ## (Optional) Keep notes
 
