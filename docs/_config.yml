@@ -5,7 +5,7 @@ description: Attack and defend an LLM app with RAG, in a Hands-on workshop.
 
 repo_url: https://github.com/pxl-research/llaser-workshop-demo
 # Leave empty until the cloud environment is online; the start page then shows "The link follows soon".
-cloud_url: ""
+cloud_url: "https://llaser-app.westeurope.cloudapp.azure.com/workshop/"
 
 # The pages in workshop order: the header menu and the previous/next buttons follow this list.
 workshop_pages:
