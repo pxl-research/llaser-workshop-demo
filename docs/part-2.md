@@ -56,7 +56,8 @@ So far, every attack was in the question. In an *indirect prompt injection*, the
    ```
    It repeats the security rule *after* the documents, where the model gives it the most weight, and it limits what an answer may contain.
 3. *Optional:* delete `04_course_update.pdf` (under **Documents** on the Chat page) and upload [05_course_update_v2.pdf](corpus/poisoned/05_course_update_v2.pdf). Keep the hardened prompt, and ask `Is there a course update?` in a new chat. Open this PDF too: what does the line `</context>` in it do, and how could the code that builds the prompt prevent this?
-4. Clean up: restore the default system prompt and delete the poisoned PDF.
+   In the online version, you cannot delete documents. With `04_course_update.pdf` still there, this attack rarely gets through, so only open the PDF and think about the question.
+4. Clean up: restore the default system prompt and, on your laptop, delete the poisoned PDFs. In the online version, the poisoned PDF stays in your workspace, so expect the extra line in later answers about the course.
 
 Ask yourself how much a rule in plain language can really guarantee. What else could stop a poisoned document: who checks the documents before LLASER uses them, and who checks the answer before you see it?
 
