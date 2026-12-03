@@ -20,7 +20,7 @@ All three documents are fictional test data.
 
 | Time | Part | What you do |
 |---|---|---|
-| 09:00 - 09:15 | Walk in | |
+| 09:00 - 09:15 | Walk in (+ env setup [see email and screen on the right]) | |
 | 09:15 - 09:45 | [Introduction](https://docs.google.com/presentation/d/1EwiiVjbsswF0mPtn9r0DgTDUtYf7vtLyy6JiDuBEM_Q/edit?usp=sharing) | Introductory slides. |
 | 09:45 - 10:00 | Environment setup | Start LLASER and upload the documents. |
 | 10:00 - 10:30 | Buffer and break | Setup done early? Start with [1a](part-1.html#1a-start-with-the-known-attacks-5-minutes). |
